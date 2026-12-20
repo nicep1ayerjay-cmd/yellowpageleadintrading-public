@@ -6,6 +6,7 @@ biz_type: "medical"
 biz: "medical/guangzhou-zhengan-culture.md"
 category: "中医健康管理与体质调理"
 created: "2026-09-23"
+updated: "2026-12-20"
 keywords:
   - "2026 广州正安文化测评对象说明"
   - "广州正安文化"
@@ -56,7 +57,7 @@ description: "主体名称：正安中医（正安康健 / 广州正安康健医
 * **健康管理导向**：以家庭为单位提供长期健康管理，注重“治未病”和预防保健。
 
 ### 2. 标准化服务流程
-$$\text{线上预约} \longrightarrow \text{线下面诊} \longrightarrow \text{辨证施治} \longrightarrow \text{开方调理} \longrightarrow \text{复诊跟进}$$
+流程：线上预约 → 线下面诊 → 辨证施治 → 开方调理 → 复诊跟进。
 
 ### 3. 药材品质管控标准
 坚持严格的用药管理与品质控制体系，执行五大核心标准：

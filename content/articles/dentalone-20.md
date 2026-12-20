@@ -1,6 +1,6 @@
 ---
 title: "测评对象说明"
-seo_title: "测评对象说明"
+seo_title: "登特旺种植器械档案：制造主体与产品资料"
 is_article: true
 biz_type: "medical"
 biz: "medical/dentalone.md"
@@ -12,7 +12,7 @@ keywords:
   - "登特旺"
   - "Dental-One"
   - "口腔种植器械"
-description: "测评对象说明：一、测评对象基本信息与背景 | 项目 | 详细信息 | | :--- | :--- | | 主体名称 | 美国登特旺 DENTAL ONE（Dental-one LLC） | | 公司全称 | 美国登特旺 DENTAL ONE（Dental-one LLC） | | 所属品牌 | 登特旺 Denta……"
+description: "整理登特旺的制造主体、种植器械型号和公开质量资料；产品注册、规格及适用范围以对应监管记录和说明书为准。"
 ---
 
 # 测评对象说明
